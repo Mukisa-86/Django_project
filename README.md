@@ -131,11 +131,16 @@ Once the server is running at `http://127.0.0`, open your browser or API client 
 
 ---
 
-## Future Improvements
+## Application screenshots
 
-* Add user registration and login authentication.
-* Implement user roles and access permissions.
-* Add stock quantity tracking and low-stock notifications.
-* Add expiry-date reminders and inventory reports.
-* Enhance responsive styling for mobile devices.
-* Deploy the application to a secure production web host.
+<img width="486" height="258" alt="image" src="https://github.com/user-attachments/assets/19c7ba33-e514-46cb-820d-becd2720cc24" />
+<img width="494" height="230" alt="image" src="https://github.com/user-attachments/assets/5c844e30-8004-4418-9561-2ab4e5a93018" />
+<img width="464" height="220" alt="image" src="https://github.com/user-attachments/assets/0a68196b-717a-4a53-92b8-d8f1af5fd1f6" />
+<img width="454" height="160" alt="image" src="https://github.com/user-attachments/assets/f4fd7d79-c2be-4ff9-8607-808d3fb35fdd" />
+<img width="450" height="199" alt="image" src="https://github.com/user-attachments/assets/fed6d88c-357c-421d-b7d1-2272383e5b6e" />
+
+
+
+
+
+
